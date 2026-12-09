@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+wfdb          # PTB-XL loading
+torch         # 1-D CNN
+neurokit2     # signal_processing/ecg_preprocessing.py
+pykalman      # signal_processing/ecg_preprocessing.py
+pytest
